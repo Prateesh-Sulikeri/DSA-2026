@@ -1,6 +1,6 @@
 ---
 tags: [dsa, index, index/master]
-last_revised: 2026-11-25
+last_revised: 2026-12-08
 ---
 
 # DSA Master Index
@@ -15,7 +15,7 @@ Tracks progress **across all patterns**. Each pattern folder has its own `00-Ind
 | ↳ 01.2 | [[02-Two-Pointers]] | | learning | 16 | 15 | 0 | 1 |
 | ↳ 01.3 | [[03-Hashing]] | | learning | 8 | 8 | 0 | 0 |
 | ↳ 01.4 | [[04-Prefix-Sum]] | | learning | 1 | 1 | 0 | 0 |
-| 02 | Sliding Window | – | not started | 0 | | | |
+| 02 | Sliding Window | [[02-Sliding-Window/00-Index\|index]] | learning | 2 | 1 | 1 | 0 |
 | 03 | Binary Search | – | not started | 0 | | | |
 | 04 | Stack / Monotonic Stack | – | not started | 0 | | | |
 | 05 | Linked List | – | not started | 0 | | | |
@@ -36,7 +36,7 @@ Tracks progress **across all patterns**. Each pattern folder has its own `00-Ind
 | 20 | 1-D DP | – | not started | 0 | | | |
 | 21 | 2-D DP | – | not started | 0 | | | |
 | 22 | Advanced (Segment Tree, etc.) | – | not started | 0 | | | |
-| | **Total** | | | **30** | **26** | **0** | **4** |
+| | **Total** | | | **32** | **27** | **1** | **4** |
 
 ## Which pattern?
 The first thing to check when you read a new problem.
@@ -70,6 +70,8 @@ The first thing to check when you read a new problem.
 | Water trapped between bars | [[02-Two-Pointers]] → opposite ends, running max (also Stack, 04) |
 | Rotate the array by k steps, in place | [[02-Two-Pointers]] → three reverses (all, first k, last n − k) |
 | Next lexicographic permutation, in place | [[02-Two-Pointers]] → pivot from the right, swap, reverse the suffix |
+| Max sum / average of a subarray of size `k` | [[02-Sliding-Window]] → fixed window, add the new, drop `nums[right − k]` |
+| Take `k` items from either end, maximise the total | [[02-Sliding-Window]] → complement: total − min window of size `n − k` |
 | Sorted array, search by order or range | Binary Search (03, not started) |
 
 ## Redo queue
@@ -81,6 +83,7 @@ Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
 | ❌ | 229 | [[01-Linear-Scan#LC 229 · Majority Element II · 🟡 Medium\|Majority Element II]] | 01.1 |
 | ❌ | 152 | [[01-Linear-Scan#LC 152 · Maximum Product Subarray · 🟡 Medium\|Maximum Product Subarray]] | 01.1 |
 | ❌ | 31 | [[02-Two-Pointers#LC 31 · Next Permutation · 🟡 Medium\|Next Permutation]] | 01.2 |
+| ⚠️ | 1423 | [[02-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 02 |
 
 ## All problems
 | # | Problem | Pattern | Technique | Diff | Confidence |
@@ -115,3 +118,5 @@ Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
 | 36 | [[03-Hashing#LC 36 · Valid Sudoku · 🟡 Medium\|Valid Sudoku]] | 01.3 Arrays › Hashing | Seen-set per row / column / box | 🟡 | ✅ |
 | 128 | [[03-Hashing#LC 128 · Longest Consecutive Sequence · 🟡 Medium\|Longest Consecutive Sequence]] | 01.3 Arrays › Hashing | HashSet, count from run starts | 🟡 | ✅ |
 | 238 | [[04-Prefix-Sum#LC 238 · Product of Array Except Self · 🟡 Medium\|Product of Array Except Self]] | 01.4 Arrays › Prefix Sum | Prefix × suffix, two passes | 🟡 | ✅ |
+| 643 | [[02-Sliding-Window#LC 643 · Maximum Average Subarray I · 🟢 Easy\|Maximum Average Subarray I]] | 02 Sliding Window | Fixed window, max sum ÷ k | 🟢 | ✅ |
+| 1423 | [[02-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 02 Sliding Window | Complement window (n − k) / swap ends | 🟡 | ⚠️ |
