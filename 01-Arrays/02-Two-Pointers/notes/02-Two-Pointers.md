@@ -31,7 +31,7 @@ last_revised: 2026-11-25
 - "Next lexicographic arrangement, in place" → scan from the right for the first dip (pivot), swap, reverse the suffix
 - "Merge in place, with the free space at the end" → pointers start at the ends and fill from the back
 - ✗ Not this when: the array is unsorted and you need original indices → HashMap ([[01-Linear-Scan]])
-- ✗ Not this when: "longest / shortest subarray that satisfies ..." → [[02-Sliding-Window]] (both pointers move the same way, tracking a window)
+- ✗ Not this when: "longest / shortest subarray that satisfies ..." → [[05-Sliding-Window]] (both pointers move the same way, tracking a window)
 
 ## Template
 ```java
@@ -664,7 +664,7 @@ return write;                             // new length
 ## Related
 - [[01-Linear-Scan]]: sibling Arrays sub-topic; use a HashMap when the input is unsorted and indices matter.
 - [[03-Hashing#LC 1 · Two Sum (HashMap) · 🟢 Easy|LC 1 Two Sum (HashMap)]]: unsorted + indices needed → HashMap beats [[#LC 1 · Two Sum (Sort + Two Pointers) · 🟢 Easy|sort + two pointers]] (the sorted version is [[#LC 167 · Two Sum II · 🟡 Medium|LC 167 Two Sum II]]).
-- [[02-Sliding-Window]]: two pointers moving the same way over a contiguous window.
+- [[05-Sliding-Window]]: two pointers moving the same way over a contiguous window.
 - [[06-Fast-Slow-Pointers]]: the same idea on linked lists (cycle, middle).
 - [[11-Greedy]]: [[#LC 455 · Assign Cookies · 🟢 Easy|LC 455 Assign Cookies]] and [[#LC 881 · Boats to Save People · 🟡 Medium|LC 881 Boats to Save People]] are also greedy problems (sort, then match greedily).
 - [[04-Stack]]: [[#LC 42 · Trapping Rain Water · 🔴 Hard|LC 42 Trapping Rain Water]] can also be solved with a monotonic stack.

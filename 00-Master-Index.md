@@ -1,6 +1,6 @@
 ---
 tags: [dsa, index, index/master]
-last_revised: 2026-12-08
+last_revised: 2026-12-10
 ---
 
 # DSA Master Index
@@ -10,33 +10,34 @@ Tracks progress **across all patterns**. Each pattern folder has its own `00-Ind
 ## Progress
 | # | Pattern | Pattern index | Status | Problems | ✅ | ⚠️ | ❌ |
 |---|---------|---------------|--------|----------|----|----|----|
-| 01 | Arrays | [[01-Arrays/00-Index\|index]] | learning | 30 | 26 | 0 | 4 |
+| 01 | Arrays | [[01-Arrays/00-Index\|index]] | learning | 33 | 28 | 1 | 4 |
 | ↳ 01.1 | [[01-Linear-Scan]] | | learning | 5 | 2 | 0 | 3 |
 | ↳ 01.2 | [[02-Two-Pointers]] | | learning | 16 | 15 | 0 | 1 |
 | ↳ 01.3 | [[03-Hashing]] | | learning | 8 | 8 | 0 | 0 |
 | ↳ 01.4 | [[04-Prefix-Sum]] | | learning | 1 | 1 | 0 | 0 |
-| 02 | Sliding Window | [[02-Sliding-Window/00-Index\|index]] | learning | 2 | 1 | 1 | 0 |
-| 03 | Binary Search | – | not started | 0 | | | |
-| 04 | Stack / Monotonic Stack | – | not started | 0 | | | |
-| 05 | Linked List | – | not started | 0 | | | |
-| 06 | Fast & Slow Pointers | – | not started | 0 | | | |
-| 07 | Binary Tree (DFS/BFS) | – | not started | 0 | | | |
-| 08 | Binary Search Tree | – | not started | 0 | | | |
-| 09 | Heap / Top-K | – | not started | 0 | | | |
-| 10 | Intervals | – | not started | 0 | | | |
-| 11 | Greedy | – | not started | 0 | | | |
-| 12 | Trie | – | not started | 0 | | | |
-| 13 | Bit Manipulation | – | not started | 0 | | | |
-| 14 | Math & Geometry | – | not started | 0 | | | |
-| 15 | Backtracking | – | not started | 0 | | | |
-| 16 | Graphs (BFS/DFS) | – | not started | 0 | | | |
-| 17 | Topological Sort | – | not started | 0 | | | |
-| 18 | Union Find | – | not started | 0 | | | |
-| 19 | Shortest Path | – | not started | 0 | | | |
-| 20 | 1-D DP | – | not started | 0 | | | |
-| 21 | 2-D DP | – | not started | 0 | | | |
-| 22 | Advanced (Segment Tree, etc.) | – | not started | 0 | | | |
-| | **Total** | | | **32** | **27** | **1** | **4** |
+| ↳ 01.5 | [[05-Sliding-Window]] | | learning | 3 | 2 | 1 | 0 |
+| 02 | Binary Search | – | not started | 0 | | | |
+| 03 | Stack / Monotonic Stack | – | not started | 0 | | | |
+| 04 | Linked List | – | not started | 0 | | | |
+| 05 | Fast & Slow Pointers | – | not started | 0 | | | |
+| 06 | Binary Tree (DFS/BFS) | – | not started | 0 | | | |
+| 07 | Binary Search Tree | – | not started | 0 | | | |
+| 08 | Heap / Top-K | – | not started | 0 | | | |
+| 09 | Intervals | – | not started | 0 | | | |
+| 10 | Greedy | – | not started | 0 | | | |
+| 11 | Trie | – | not started | 0 | | | |
+| 12 | Bit Manipulation | – | not started | 0 | | | |
+| 13 | Math & Geometry | – | not started | 0 | | | |
+| 14 | Backtracking | – | not started | 0 | | | |
+| 15 | Graphs (BFS/DFS) | – | not started | 0 | | | |
+| 16 | Topological Sort | – | not started | 0 | | | |
+| 17 | Union Find | – | not started | 0 | | | |
+| 18 | Shortest Path | – | not started | 0 | | | |
+| 19 | 1-D DP | – | not started | 0 | | | |
+| 20 | 2-D DP | – | not started | 0 | | | |
+| 21 | Advanced (Segment Tree, etc.) | – | not started | 0 | | | |
+| 22 | Smartsheet Prep | [[22-Smartsheet-Prep/00-Index\|index]] | learning | 0 | | | |
+| | **Total** | | | **33** | **28** | **1** | **4** |
 
 ## Which pattern?
 The first thing to check when you read a new problem.
@@ -55,7 +56,7 @@ The first thing to check when you read a new problem.
 | Group items sharing a canonical form (anagrams) | [[03-Hashing]] → HashMap key → list |
 | No repeats in any row / column / box (Sudoku) | [[03-Hashing]] → one seen-set per group |
 | Longest run of consecutive values, unsorted, O(n) | [[03-Hashing]] → HashSet, count only from run starts (`x − 1` missing) |
-| Top k most frequent values | [[03-Hashing]] → count map + bucket by frequency (or a size-k heap, Heap 09) |
+| Top k most frequent values | [[03-Hashing]] → count map + bucket by frequency (or a size-k heap, Heap 08) |
 | Count subarrays with sum = k | [[04-Prefix-Sum]] → prefix sum + HashMap of seen prefixes |
 | Product / sum of everything except `nums[i]`, no division | [[04-Prefix-Sum]] → prefix × suffix, two passes |
 | Sorted array, pair / triplet with sum = target | [[02-Two-Pointers]] → opposite ends |
@@ -65,14 +66,15 @@ The first thing to check when you read a new problem.
 | Count triplets that form a triangle | [[02-Two-Pointers]] → sort, fix the largest side, count `right − left` |
 | Max area between two lines | [[02-Two-Pointers]] → opposite ends, move the shorter line |
 | Triplets / quadruplets summing to target | [[02-Two-Pointers]] → sort + fix k−2 + two pointers |
-| Match two lists (each item once), maximise the matches | [[02-Two-Pointers]] → sort both + greedy match (also Greedy, 11) |
-| Fewest boats / pairs (at most 2, total ≤ limit) | [[02-Two-Pointers]] → sort, heaviest + lightest (also Greedy, 11) |
-| Water trapped between bars | [[02-Two-Pointers]] → opposite ends, running max (also Stack, 04) |
+| Match two lists (each item once), maximise the matches | [[02-Two-Pointers]] → sort both + greedy match (also Greedy, 10) |
+| Fewest boats / pairs (at most 2, total ≤ limit) | [[02-Two-Pointers]] → sort, heaviest + lightest (also Greedy, 10) |
+| Water trapped between bars | [[02-Two-Pointers]] → opposite ends, running max (also Stack, 03) |
 | Rotate the array by k steps, in place | [[02-Two-Pointers]] → three reverses (all, first k, last n − k) |
 | Next lexicographic permutation, in place | [[02-Two-Pointers]] → pivot from the right, swap, reverse the suffix |
-| Max sum / average of a subarray of size `k` | [[02-Sliding-Window]] → fixed window, add the new, drop `nums[right − k]` |
-| Take `k` items from either end, maximise the total | [[02-Sliding-Window]] → complement: total − min window of size `n − k` |
-| Sorted array, search by order or range | Binary Search (03, not started) |
+| Max sum / average of a subarray of size `k` | [[05-Sliding-Window]] → fixed window, add the new, drop `nums[right − k]` |
+| Take `k` items from either end, maximise the total | [[05-Sliding-Window]] → complement: total − min window of size `n − k` |
+| Size-`k` subarray with all distinct values | [[05-Sliding-Window]] → fixed window + count map, valid when `count.size() == k` |
+| Sorted array, search by order or range | Binary Search (02, not started) |
 
 ## Redo queue
 Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
@@ -83,7 +85,7 @@ Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
 | ❌ | 229 | [[01-Linear-Scan#LC 229 · Majority Element II · 🟡 Medium\|Majority Element II]] | 01.1 |
 | ❌ | 152 | [[01-Linear-Scan#LC 152 · Maximum Product Subarray · 🟡 Medium\|Maximum Product Subarray]] | 01.1 |
 | ❌ | 31 | [[02-Two-Pointers#LC 31 · Next Permutation · 🟡 Medium\|Next Permutation]] | 01.2 |
-| ⚠️ | 1423 | [[02-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 02 |
+| ⚠️ | 1423 | [[05-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 01.5 |
 
 ## All problems
 | # | Problem | Pattern | Technique | Diff | Confidence |
@@ -118,5 +120,6 @@ Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
 | 36 | [[03-Hashing#LC 36 · Valid Sudoku · 🟡 Medium\|Valid Sudoku]] | 01.3 Arrays › Hashing | Seen-set per row / column / box | 🟡 | ✅ |
 | 128 | [[03-Hashing#LC 128 · Longest Consecutive Sequence · 🟡 Medium\|Longest Consecutive Sequence]] | 01.3 Arrays › Hashing | HashSet, count from run starts | 🟡 | ✅ |
 | 238 | [[04-Prefix-Sum#LC 238 · Product of Array Except Self · 🟡 Medium\|Product of Array Except Self]] | 01.4 Arrays › Prefix Sum | Prefix × suffix, two passes | 🟡 | ✅ |
-| 643 | [[02-Sliding-Window#LC 643 · Maximum Average Subarray I · 🟢 Easy\|Maximum Average Subarray I]] | 02 Sliding Window | Fixed window, max sum ÷ k | 🟢 | ✅ |
-| 1423 | [[02-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 02 Sliding Window | Complement window (n − k) / swap ends | 🟡 | ⚠️ |
+| 643 | [[05-Sliding-Window#LC 643 · Maximum Average Subarray I · 🟢 Easy\|Maximum Average Subarray I]] | 01.5 Arrays › Sliding Window | Fixed window, max sum ÷ k | 🟢 | ✅ |
+| 1423 | [[05-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 01.5 Arrays › Sliding Window | Complement window (n − k) / swap ends | 🟡 | ⚠️ |
+| 2461 | [[05-Sliding-Window#LC 2461 · Maximum Sum of Distinct Subarrays With Length K · 🟡 Medium\|Max Sum of Distinct Subarrays (size k)]] | 01.5 Arrays › Sliding Window | Fixed window + count map | 🟡 | ✅ |

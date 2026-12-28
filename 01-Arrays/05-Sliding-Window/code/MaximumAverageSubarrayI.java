@@ -1,5 +1,5 @@
 // LC 643 · Maximum Average Subarray I · Easy
-// Run: java MaximumAverageSubarrayI.java   (from "02-Sliding-Window/code/")
+// Run: java MaximumAverageSubarrayI.java   (from "01-Arrays/05-Sliding-Window/code/")
 
 public class MaximumAverageSubarrayI {
     // ===== SOLUTION =====

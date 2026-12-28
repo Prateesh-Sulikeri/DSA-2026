@@ -1,5 +1,5 @@
 // LC 1423 · Maximum Points You Can Obtain from Cards · Medium
-// Run: java MaximumPointsYouCanObtainFromCards.java   (from "02-Sliding-Window/code/")
+// Run: java MaximumPointsYouCanObtainFromCards.java   (from "01-Arrays/05-Sliding-Window/code/")
 
 import java.util.Arrays;
 import java.util.stream.IntStream;

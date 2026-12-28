@@ -230,6 +230,6 @@ return best;
 
 ## Related
 - [[03-Binary-Search]]: alternative when the array is sorted.
-- [[02-Sliding-Window]]: also contiguous subarrays, but needs non-negative values; Kadane handles negatives.
+- [[05-Sliding-Window]]: also contiguous subarrays, but needs non-negative values; Kadane handles negatives.
 - [[04-Prefix-Sum]]: Kadane = best (prefix[i] − min earlier prefix); use prefix sums for "sum = k" counts.
 - [[02-Two-Pointers]]: sibling Arrays sub-topic; use it when the array is sorted or you compare pairs from both ends.

@@ -1,7 +1,7 @@
 ---
 tags: [dsa, index, index/pattern, pattern/arrays-hashing]
 status: learning
-last_revised: 2026-11-25
+last_revised: 2026-12-10
 ---
 
 # 01 · Arrays: Index
@@ -15,6 +15,7 @@ last_revised: 2026-11-25
 | 02 | Two Pointers | [[02-Two-Pointers]] | `02-Two-Pointers/code/` | – | learning |
 | 03 | Hashing | [[03-Hashing]] | `03-Hashing/code/` | – | learning |
 | 04 | Prefix Sum | [[04-Prefix-Sum]] | `04-Prefix-Sum/code/` | – | learning |
+| 05 | Sliding Window | [[05-Sliding-Window]] | `05-Sliding-Window/code/` | – | learning |
 
 Run a practice file with `java <ProblemName>.java` from its `code/` folder (or F5 in Zed).
 
@@ -53,6 +54,10 @@ Run a practice file with `java <ProblemName>.java` from its `code/` folder (or F
 | Rotate the array by k steps, in place | [[02-Two-Pointers#LC 189 · Rotate Array · 🟡 Medium\|LC 189 Rotate Array]] (`k %= n`, reverse all, reverse both parts) |
 | Next lexicographic arrangement, in place | [[02-Two-Pointers#LC 31 · Next Permutation · 🟡 Medium\|LC 31 Next Permutation]] (pivot from the right, swap, reverse the suffix) |
 | Water trapped between bars | [[02-Two-Pointers#LC 42 · Trapping Rain Water · 🔴 Hard\|LC 42 Trapping Rain Water]] (opposite ends, move the side with the smaller max) |
+| Max sum / average of a subarray of size `k` | [[05-Sliding-Window#LC 643 · Maximum Average Subarray I · 🟢 Easy\|LC 643 Maximum Average Subarray I]] (fixed window, add the new, drop `nums[right − k]`) |
+| Take `k` items from the start or the end, maximise the total | [[05-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|LC 1423 Maximum Points from Cards]] (complement: total − min window of size `n − k`) |
+| Max sum of a size-`k` subarray with all distinct values | [[05-Sliding-Window#LC 2461 · Maximum Sum of Distinct Subarrays With Length K · 🟡 Medium\|LC 2461 Maximum Sum of Distinct Subarrays]] (fixed window + count map, valid when `count.size() == k`) |
+| Longest / shortest subarray / substring such that … | [[05-Sliding-Window#Template\|Sliding Window]] (variable: grow right, shrink left while invalid) |
 
 ## Problems
 | # | Problem | Sub-topic | Technique | Diff | Confidence | Practice file |
@@ -87,5 +92,8 @@ Run a practice file with `java <ProblemName>.java` from its `code/` folder (or F
 | 36 | [[03-Hashing#LC 36 · Valid Sudoku · 🟡 Medium\|Valid Sudoku]] | Hashing | Seen-set per row / column / box | 🟡 | ✅ | `ValidSudoku.java` |
 | 128 | [[03-Hashing#LC 128 · Longest Consecutive Sequence · 🟡 Medium\|Longest Consecutive Sequence]] | Hashing | HashSet, count from run starts | 🟡 | ✅ | `LongestConsecutiveSequence.java` |
 | 238 | [[04-Prefix-Sum#LC 238 · Product of Array Except Self · 🟡 Medium\|Product of Array Except Self]] | Prefix Sum | Prefix × suffix, two passes | 🟡 | ✅ | `ProductOfArrayExceptSelf.java` |
+| 643 | [[05-Sliding-Window#LC 643 · Maximum Average Subarray I · 🟢 Easy\|Maximum Average Subarray I]] | Sliding Window | Fixed window, max sum ÷ k | 🟢 | ✅ | `MaximumAverageSubarrayI.java` |
+| 1423 | [[05-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | Sliding Window | Complement window (n − k) / swap ends | 🟡 | ⚠️ | `MaximumPointsYouCanObtainFromCards.java` |
+| 2461 | [[05-Sliding-Window#LC 2461 · Maximum Sum of Distinct Subarrays With Length K · 🟡 Medium\|Max Sum of Distinct Subarrays (size k)]] | Sliding Window | Fixed window + count map | 🟡 | ✅ | `MaximumSumOfDistinctSubarraysWithLengthK.java` |
 
-**Totals:** 30 problems · ✅ 26 · ⚠️ 0 · ❌ 4 (Linear Scan 5 · Two Pointers 16 · Hashing 8 · Prefix Sum 1). LC 1 Two Sum and LC 169 Majority Element are counted once per approach.
+**Totals:** 33 problems · ✅ 28 · ⚠️ 1 · ❌ 4 (Linear Scan 5 · Two Pointers 16 · Hashing 8 · Prefix Sum 1 · Sliding Window 3). LC 1 Two Sum and LC 169 Majority Element are counted once per approach.

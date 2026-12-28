@@ -23,17 +23,18 @@ Every rule below serves both goals. All the important information is in the note
   │   │   └── pdfs/<Section>_Cheat_Sheet.pdf · _Revision_Sheet.pdf · _Detailed_Notes.pdf
   │   ├── 02-Two-Pointers/
   │   ├── 03-Hashing/
-  │   └── 04-Prefix-Sum/
-  │       ├── notes/04-Prefix-Sum.md
+  │   ├── 04-Prefix-Sum/
+  │   └── 05-Sliding-Window/
+  │       ├── notes/05-Sliding-Window.md
   │       ├── code/
   │       └── pdfs/
-  └── 02-Sliding-Window/           ← pattern WITHOUT sub-topics
+  └── 02-Binary-Search/            ← pattern WITHOUT sub-topics
       ├── 00-Index.md
-      ├── notes/02-Sliding-Window.md
+      ├── notes/02-Binary-Search.md
       ├── code/
       └── pdfs/
   ```
-- Pattern file: `NN-Pattern-Name/notes/NN-Pattern-Name.md` (for example `02-Sliding-Window/notes/02-Sliding-Window.md`).
+- Pattern file: `NN-Pattern-Name/notes/NN-Pattern-Name.md` (for example `02-Binary-Search/notes/02-Binary-Search.md`).
 - **Sub-topics:** a big pattern can be split into sub-topic folders `NN-Pattern/MM-Sub-topic/`, each with its own `notes/`, `code/`, `pdfs/`. Then the sub-topic file *is* the pattern file in every rule below (template, problems, PDFs). The pattern keeps a single `00-Index.md` covering all its sub-topics, with a **Sub-topics** table and a Sub-topic column in **Problems**.
 - `pdfs/` folders are git-ignored (generated output). Everything else is checked in.
 
@@ -56,16 +57,16 @@ Every rule below serves both goals. All the important information is in the note
 ### Suggested pattern order
 
 ```
-01 Arrays                  07 Binary Tree (DFS/BFS)   15 Backtracking
-   ↳ 01 Linear Scan        08 Binary Search Tree      16 Graphs (BFS/DFS)
-   ↳ 02 Two Pointers       09 Heap / Top-K            17 Topological Sort
-   ↳ 03 Hashing            10 Intervals               18 Union Find
-   ↳ 04 Prefix Sum         11 Greedy                  19 Shortest Path
-02 Sliding Window          12 Trie                    20 1-D DP
-03 Binary Search           13 Bit Manipulation        21 2-D DP
-04 Stack / Monotonic Stack 14 Math & Geometry         22 Advanced (Segment Tree, etc.)
-05 Linked List
-06 Fast & Slow Pointers
+01 Arrays                  06 Binary Tree (DFS/BFS)   14 Backtracking
+   ↳ 01 Linear Scan        07 Binary Search Tree      15 Graphs (BFS/DFS)
+   ↳ 02 Two Pointers       08 Heap / Top-K            16 Topological Sort
+   ↳ 03 Hashing            09 Intervals               17 Union Find
+   ↳ 04 Prefix Sum         10 Greedy                  18 Shortest Path
+   ↳ 05 Sliding Window     11 Trie                    19 1-D DP
+02 Binary Search           12 Bit Manipulation        20 2-D DP
+03 Stack / Monotonic Stack 13 Math & Geometry         21 Advanced (Segment Tree, etc.)
+04 Linked List
+05 Fast & Slow Pointers
 ```
 
 Rename, merge or reorder these as the notes grow. Keep the numbering continuous.

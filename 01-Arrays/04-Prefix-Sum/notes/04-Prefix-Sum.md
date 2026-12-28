@@ -20,7 +20,7 @@ last_revised: 2026-11-24
 - "Count subarrays with sum = k" → prefix sum + HashMap of how often each prefix has been seen, look up `prefix − k`
 - "Pivot / equilibrium index" → left sum == total − left sum − `nums[i]`
 - ✗ Not this when: max / min sum of a contiguous subarray → Kadane, [[01-Linear-Scan]]
-- ✗ Not this when: all values are non-negative and the window has a size or sum limit → [[02-Sliding-Window]]
+- ✗ Not this when: all values are non-negative and the window has a size or sum limit → [[05-Sliding-Window]]
 
 ## Template
 ```java
@@ -94,4 +94,4 @@ for (int i = n - 1; i >= 0; i--) {
 ## Related
 - [[01-Linear-Scan]]: Kadane is "best prefix minus smallest earlier prefix" done in one pass; use it for max / min subarray sums.
 - [[03-Hashing]]: "count subarrays with sum = k" pairs a prefix sum with a HashMap of seen prefixes.
-- [[02-Sliding-Window]]: contiguous subarrays too, but only when every value is non-negative.
+- [[05-Sliding-Window]]: contiguous subarrays too, but only when every value is non-negative.

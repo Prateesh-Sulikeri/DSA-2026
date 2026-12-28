@@ -422,4 +422,4 @@ for (int num : nums) {
 - LC 169 Majority Element, O(1)-space approach: [[01-Linear-Scan#LC 169 · Majority Element · 🟢 Easy|Boyer-Moore voting]].
 - [[02-Two-Pointers]]: sibling Arrays sub-topic; use it instead of a set when the input is sorted.
 - [[09-Heap]]: LC 347 Top K Frequent Elements also fits Heap / Top-K; the size-k min-heap approach is in its code callout.
-- [[02-Sliding-Window]]: "duplicate within distance k" keeps a set of only the last k values.
+- [[05-Sliding-Window]]: "duplicate within distance k" keeps a set of only the last k values.
