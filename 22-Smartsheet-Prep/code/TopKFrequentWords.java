@@ -7,7 +7,39 @@ public class TopKFrequentWords {
     // ===== SOLUTION =====
     static class Solution {
         public List<String> topKFrequent(String[] words, int k) {
-            return null; // TODO
+            Map<String, Integer> freqMap = new HashMap<>();
+
+            for (String s : words) {
+                freqMap.put(s, freqMap.getOrDefault(s, 0) + 1);
+            }
+
+            PriorityQueue<String> minHeap = new PriorityQueue<>(
+                (a, b) -> {
+                    if (freqMap.get(a).equals(freqMap.get(b))) {
+                        return b.compareTo(a);
+                    }
+                    return Integer.compare(freqMap.get(a), freqMap.get(b));
+                }
+            );
+
+            for (String s : freqMap.keySet()) {
+                minHeap.offer(s);
+
+                if (minHeap.size() > k) {
+                    minHeap.poll();
+                }
+            }
+
+            List<String> res = new ArrayList<>();
+
+
+            while (!minHeap.isEmpty()) {
+                res.add(minHeap.poll());
+            }
+
+            Collections.reverse(res);
+
+            return res;
         }
     }
 

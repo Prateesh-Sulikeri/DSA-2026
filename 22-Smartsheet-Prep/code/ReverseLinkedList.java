@@ -7,7 +7,17 @@ public class ReverseLinkedList {
     // ===== SOLUTION =====
     static class Solution {
         public ListNode reverseList(ListNode head) {
-            return null; // TODO
+            ListNode prev = null;
+            ListNode curr = head;
+
+            while (curr != null) {
+                ListNode saved = curr.next;
+                curr.next = prev;
+                prev = curr;
+                curr = saved;
+            }
+
+            return prev;
         }
     }
 
