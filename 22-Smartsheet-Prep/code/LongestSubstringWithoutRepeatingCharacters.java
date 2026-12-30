@@ -7,7 +7,29 @@ public class LongestSubstringWithoutRepeatingCharacters {
     // ===== SOLUTION =====
     static class Solution {
         public int lengthOfLongestSubstring(String s) {
-            return -1; // TODO
+            Set<Character> seen = new HashSet<>();
+
+            int maxLen = 0;
+            int left = 0;
+
+            for (int right=0 ; right<s.length() ; right++) {
+                if (!seen.contains(s.charAt(right))) {
+                    seen.add(s.charAt(right));
+                    int winSize = right - left + 1;
+                    maxLen = Math.max(maxLen, winSize);
+                }
+                else {
+                    while (s.charAt(left) != s.charAt(right)) {
+                        seen.remove(s.charAt(left));
+                        left++;
+                    }
+                    seen.remove(s.charAt(left));
+                    left++;
+                    seen.add(s.charAt(right));
+                }
+            }
+
+            return maxLen;
         }
     }
 
