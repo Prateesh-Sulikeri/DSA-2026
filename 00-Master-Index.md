@@ -1,6 +1,6 @@
 ---
 tags: [dsa, index, index/master]
-last_revised: 2026-12-10
+last_revised: 2026-12-30
 ---
 
 # DSA Master Index
@@ -17,7 +17,7 @@ Tracks progress **across all patterns**. Each pattern folder has its own `00-Ind
 | ↳ 01.4 | [[04-Prefix-Sum]] | | learning | 1 | 1 | 0 | 0 |
 | ↳ 01.5 | [[05-Sliding-Window]] | | learning | 3 | 2 | 1 | 0 |
 | 02 | Binary Search | – | not started | 0 | | | |
-| 03 | Stack / Monotonic Stack | – | not started | 0 | | | |
+| 03 | Stack / Monotonic Stack | [[03-Stack/00-Index\|index]] | learning | 1 | 0 | 1 | 0 |
 | 04 | Linked List | – | not started | 0 | | | |
 | 05 | Fast & Slow Pointers | – | not started | 0 | | | |
 | 06 | Binary Tree (DFS/BFS) | – | not started | 0 | | | |
@@ -37,7 +37,7 @@ Tracks progress **across all patterns**. Each pattern folder has its own `00-Ind
 | 20 | 2-D DP | – | not started | 0 | | | |
 | 21 | Advanced (Segment Tree, etc.) | – | not started | 0 | | | |
 | 22 | Smartsheet Prep | [[22-Smartsheet-Prep/00-Index\|index]] | learning | 0 | | | |
-| | **Total** | | | **33** | **28** | **1** | **4** |
+| | **Total** | | | **34** | **28** | **2** | **4** |
 
 ## Which pattern?
 The first thing to check when you read a new problem.
@@ -74,6 +74,7 @@ The first thing to check when you read a new problem.
 | Max sum / average of a subarray of size `k` | [[05-Sliding-Window]] → fixed window, add the new, drop `nums[right − k]` |
 | Take `k` items from either end, maximise the total | [[05-Sliding-Window]] → complement: total − min window of size `n − k` |
 | Size-`k` subarray with all distinct values | [[05-Sliding-Window]] → fixed window + count map, valid when `count.size() == k` |
+| Next greater / warmer element, or how many steps until it | [[03-Stack]] → monotonic stack, pop while new > top |
 | Sorted array, search by order or range | Binary Search (02, not started) |
 
 ## Redo queue
@@ -86,6 +87,7 @@ Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
 | ❌ | 152 | [[01-Linear-Scan#LC 152 · Maximum Product Subarray · 🟡 Medium\|Maximum Product Subarray]] | 01.1 |
 | ❌ | 31 | [[02-Two-Pointers#LC 31 · Next Permutation · 🟡 Medium\|Next Permutation]] | 01.2 |
 | ⚠️ | 1423 | [[05-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 01.5 |
+| ⚠️ | 739 | [[03-Stack#LC 739 · Daily Temperatures · 🟡 Medium\|Daily Temperatures]] | 03 |
 
 ## All problems
 | # | Problem | Pattern | Technique | Diff | Confidence |
@@ -123,3 +125,4 @@ Problems marked ❌ or ⚠️, worst first. Clear a row when it reaches ✅.
 | 643 | [[05-Sliding-Window#LC 643 · Maximum Average Subarray I · 🟢 Easy\|Maximum Average Subarray I]] | 01.5 Arrays › Sliding Window | Fixed window, max sum ÷ k | 🟢 | ✅ |
 | 1423 | [[05-Sliding-Window#LC 1423 · Maximum Points You Can Obtain from Cards · 🟡 Medium\|Maximum Points from Cards]] | 01.5 Arrays › Sliding Window | Complement window (n − k) / swap ends | 🟡 | ⚠️ |
 | 2461 | [[05-Sliding-Window#LC 2461 · Maximum Sum of Distinct Subarrays With Length K · 🟡 Medium\|Max Sum of Distinct Subarrays (size k)]] | 01.5 Arrays › Sliding Window | Fixed window + count map | 🟡 | ✅ |
+| 739 | [[03-Stack#LC 739 · Daily Temperatures · 🟡 Medium\|Daily Temperatures]] | 03 Stack | Monotonic stack, next greater | 🟡 | ⚠️ |
