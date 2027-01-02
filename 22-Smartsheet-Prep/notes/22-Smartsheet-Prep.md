@@ -1,7 +1,7 @@
 ---
 tags: [dsa, pattern/smartsheet-prep]
 status: learning
-last_revised: 2026-12-25
+last_revised: 2026-12-30
 ---
 
 # Smartsheet Prep
@@ -508,6 +508,140 @@ Stretch goal. Skip it if you're short on time.
 
 - **Key insight:** 
 - **Practice:** `22-Smartsheet-Prep/code/LruCache.java` · run: `java LruCache.java` from that folder (or F5 in Zed)
+
+
+---
+
+## Extra · Added later
+
+### LC 387 · First Unique Character in a String · 🟢 Easy
+[Link](https://leetcode.com/problems/first-unique-character-in-a-string/) · Confidence: –  
+Pattern: Hashing
+*Listed in a search summary (2021 report, not checked)*
+
+- [ ] Solved without help
+- [ ] Redone the next day
+
+- **Edge cases:** `"leetcode"` gives 0 · `"aabb"` gives -1 · `""` gives -1 · capitals or spaces break `int[26]`, so ask first
+
+> [!tip]- Hint
+> You can't know a letter is unique until you've seen the whole string. So go through it twice.
+
+> [!success]- Target complexity
+> O(n) time. O(1) space, because there are only 26 letters.
+
+- **Key insight:** 
+- **Practice:** `22-Smartsheet-Prep/code/FirstUniqueCharacter.java` · run: `java FirstUniqueCharacter.java` from that folder (or F5 in Zed)
+
+
+### LC 2248 · Intersection of Multiple Arrays · 🟢 Easy
+[Link](https://leetcode.com/problems/intersection-of-multiple-arrays/) · Confidence: –  
+Pattern: Hashing
+*Closest match to "words that appear in every book" (2023 report, not checked)*
+
+The reported question used **words in books**, not numbers. After you solve it, say what changes: a word can repeat inside one book.
+
+- [ ] Solved without help
+- [ ] Redone the next day
+
+- **Edge cases:** nothing in common gives `[]` · only one array · the answer must be sorted
+
+> [!tip]- Hint
+> Count how many arrays each number appears in. Which count means "in all of them"?
+
+> [!success]- Target complexity
+> O(N + r log r) time, O(N) space. N = all numbers together, r = size of the answer.
+
+- **Key insight:** 
+- **Practice:** `22-Smartsheet-Prep/code/IntersectionOfMultipleArrays.java` · run: `java IntersectionOfMultipleArrays.java` from that folder (or F5 in Zed)
+
+
+### LC 19 · Remove Nth Node From End of List · 🟡 Medium
+[Link](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) · Confidence: –  
+Pattern: Linked list
+*Listed in a search summary (2022 report, not checked)*
+
+No recursion needed.
+
+- [ ] Solved without help
+- [ ] Redone the next day
+
+- **Edge cases:** removing the head · only one node · removing the last node
+
+> [!tip]- Hint
+> Two pointers with a gap of n between them. When the front one reaches the end, where is the back one? A dummy node before the head makes removing the head easy.
+
+> [!success]- Target complexity
+> O(L) time in one pass, O(1) space. L = length of the list.
+
+- **Key insight:** 
+- **Practice:** `22-Smartsheet-Prep/code/RemoveNthNodeFromEnd.java` · run: `java RemoveNthNodeFromEnd.java` from that folder (or F5 in Zed)
+
+
+### LC 230 · Kth Smallest Element in a BST · 🟡 Medium
+[Link](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) · Confidence: –  
+Pattern: Trees
+*My match for the reported tree and BST questions (not checked)*
+
+Do this on **recursion day**, right after Validate BST.
+
+- [ ] Solved without help
+- [ ] Redone the next day
+
+- **Edge cases:** only one node · k = 1 · k = number of nodes
+
+> [!tip]- Hint
+> In a BST, visiting left, then the node, then right gives the values in sorted order. Stop at the k-th one.
+
+> [!success]- Target complexity
+> O(h + k) time if you stop early, O(h) space. h = height of the tree.
+
+- **Key insight:** 
+- **Practice:** `22-Smartsheet-Prep/code/KthSmallestInBst.java` · run: `java KthSmallestInBst.java` from that folder (or F5 in Zed)
+
+
+### LC 236 · Lowest Common Ancestor of a Binary Tree · 🟡 Medium
+[Link](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) · Confidence: –  
+Pattern: Trees
+*My match for the reported tree questions (not checked)*
+
+**Only if time allows**, after recursion day.
+
+- [ ] Solved without help
+- [ ] Redone the next day
+
+- **Edge cases:** one node is the ancestor of the other · the answer is the root
+
+> [!tip]- Hint
+> Ask the left side and the right side: did you find p or q? What does it mean if both say yes?
+
+> [!success]- Target complexity
+> O(n) time, O(h) space. h = height of the tree.
+
+- **Key insight:** 
+- **Practice:** `22-Smartsheet-Prep/code/LowestCommonAncestor.java` · run: `java LowestCommonAncestor.java` from that folder (or F5 in Zed)
+
+
+### LC 79 · Word Search · 🟡 Medium
+[Link](https://leetcode.com/problems/word-search/) · Confidence: –  
+Pattern: Backtracking
+*Listed in a search summary (2019 report, not checked)*
+
+**Only if time allows.** Do Max Area of Island first, because it uses the same four directions.
+
+- [ ] Solved without help
+- [ ] Redone the next day
+
+- **Edge cases:** the same cell cannot be used twice · one cell · word longer than the board
+
+> [!tip]- Hint
+> From each cell, try all four directions for the next letter. Mark the cell before going deeper, and unmark it when you come back.
+
+> [!success]- Target complexity
+> O(m · n · 3^L) time, O(L) space. m × n = board size, L = word length.
+
+- **Key insight:** 
+- **Practice:** `22-Smartsheet-Prep/code/WordSearch.java` · run: `java WordSearch.java` from that folder (or F5 in Zed)
 
 
 ---

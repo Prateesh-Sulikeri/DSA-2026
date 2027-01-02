@@ -1,7 +1,7 @@
 ---
 tags: [dsa, index, index/pattern, pattern/smartsheet-prep]
 status: learning
-last_revised: 2026-12-25
+last_revised: 2026-12-30
 ---
 
 # 22 · Smartsheet Prep: Index
@@ -43,5 +43,11 @@ Confidence: ✅ can solve cold · ⚠️ shaky · ❌ couldn't solve · – not 
 | 4 | 704 | [[22-Smartsheet-Prep#LC 704 · Binary Search · 🟢 Easy\|Binary Search]] | Binary search | 02 Binary Search | 🟢 | – | `BinarySearch.java` |
 | 4 | 3484 | [[22-Smartsheet-Prep#LC 3484 · Design Spreadsheet · 🟡 Medium\|Design Spreadsheet]] | Design | stays here | 🟡 | – | `DesignSpreadsheet.java` |
 | 4 | 146 | [[22-Smartsheet-Prep#LC 146 · LRU Cache · 🟡 Medium\|LRU Cache]] | Design | stays here | 🟡 | – | `LruCache.java` |
+| Extra | 387 | [[22-Smartsheet-Prep#LC 387 · First Unique Character in a String · 🟢 Easy\|First Unique Character in a String]] | Hashing | 01.3 Hashing | 🟢 | – | `FirstUniqueCharacter.java` |
+| Extra | 2248 | [[22-Smartsheet-Prep#LC 2248 · Intersection of Multiple Arrays · 🟢 Easy\|Intersection of Multiple Arrays]] | Hashing | 01.3 Hashing | 🟢 | – | `IntersectionOfMultipleArrays.java` |
+| Extra | 19 | [[22-Smartsheet-Prep#LC 19 · Remove Nth Node From End of List · 🟡 Medium\|Remove Nth Node From End of List]] | Linked list | 04 Linked List | 🟡 | – | `RemoveNthNodeFromEnd.java` |
+| Extra | 230 | [[22-Smartsheet-Prep#LC 230 · Kth Smallest Element in a BST · 🟡 Medium\|Kth Smallest Element in a BST]] | Trees | 07 Binary Search Tree | 🟡 | – | `KthSmallestInBst.java` |
+| Extra | 236 | [[22-Smartsheet-Prep#LC 236 · Lowest Common Ancestor of a Binary Tree · 🟡 Medium\|Lowest Common Ancestor of a Binary Tree]] | Trees | 06 Binary Tree | 🟡 | – | `LowestCommonAncestor.java` |
+| Extra | 79 | [[22-Smartsheet-Prep#LC 79 · Word Search · 🟡 Medium\|Word Search]] | Backtracking | 14 Backtracking | 🟡 | – | `WordSearch.java` |
 
-**Totals:** 22 problems · ✅ 0 · ⚠️ 0 · ❌ 0 · not tried 22
+**Totals:** 28 problems · ✅ 0 · ⚠️ 0 · ❌ 0 · not tried 28
